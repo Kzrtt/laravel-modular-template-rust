@@ -1,0 +1,11 @@
+{
+  "reports": [
+    {
+      "id": "v0.1.0/feat_port_laravel_rust",
+      "file": "docs/reports/v0.1.0/feat_port_laravel_rust.md",
+      "title": "Port do template modular para Laravel Rust",
+      "delivered_at": "2026-12-08",
+      "status": "pending"
+    }
+  ]
+}

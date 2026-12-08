@@ -1,0 +1,18 @@
+[package]
+name = "lmt_notifications"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+# Fronteira de módulo: a lista abaixo é a ÚNICA porta para fora. Um módulo de domínio depende só do
+# `lmt_core` (contratos, eventos, DTOs, kernel); importar outro módulo de domínio não compila, e o
+# teste de arquitetura (tests/arquitetura.rs) impede que alguém acrescente a dependência aqui.
+[dependencies]
+laravel-rust.workspace = true
+async-trait.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+lmt_core.workspace = true
